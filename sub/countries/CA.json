@@ -288,14 +288,6 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDE8\uD83C\uDDE6 Canada - SS 51.222.155.113:5601",
-      "type": "ss",
-      "server": "51.222.155.113",
-      "port": 5601,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
       "name": "\uD83C\uDDE8\uD83C\uDDE6 Canada - SS 51.222.107.43:2083",
       "type": "ss",
       "server": "51.222.107.43",
@@ -356,6 +348,14 @@
       "type": "ss",
       "server": "15.235.57.6",
       "port": 8080,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDE8\uD83C\uDDE6 Canada - SS 51.222.155.113:5601",
+      "type": "ss",
+      "server": "51.222.155.113",
+      "port": 5601,
       "cipher": "auto",
       "password": ""
     },
@@ -937,6 +937,15 @@
       "flow": ""
     },
     {
+      "name": "\uD83C\uDDE8\uD83C\uDDE6 Canada - VLESS 66.70.179.198:2053",
+      "type": "vless",
+      "server": "66.70.179.198",
+      "port": 2053,
+      "uuid": "54e63e71-e69e-4955-ad51-20b8dcb23587",
+      "tls": true,
+      "flow": ""
+    },
+    {
       "name": "\uD83C\uDDE8\uD83C\uDDE6 Canada - VLESS 15.223.121.250:41087",
       "type": "vless",
       "server": "15.223.121.250",
@@ -1059,15 +1068,6 @@
       "server": "23.227.60.231",
       "port": 443,
       "uuid": "c8a4ced0-b100-4700-8857-d06ca3b251af",
-      "tls": true,
-      "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDE8\uD83C\uDDE6 Canada - VLESS 66.70.179.198:2053",
-      "type": "vless",
-      "server": "66.70.179.198",
-      "port": 2053,
-      "uuid": "dc620cd6-a9d8-4a0f-8f18-006b895db77e",
       "tls": true,
       "flow": ""
     },
@@ -1755,7 +1755,6 @@
         "\uD83C\uDDE8\uD83C\uDDE6 Canada - SS 134.195.196.149:8090",
         "\uD83C\uDDE8\uD83C\uDDE6 Canada - SS 51.222.141.125:445",
         "\uD83C\uDDE8\uD83C\uDDE6 Canada - SS 51.222.136.236:8882",
-        "\uD83C\uDDE8\uD83C\uDDE6 Canada - SS 51.222.155.113:5601",
         "\uD83C\uDDE8\uD83C\uDDE6 Canada - SS 51.222.107.43:2083",
         "\uD83C\uDDE8\uD83C\uDDE6 Canada - SS 15.235.121.109:8080",
         "\uD83C\uDDE8\uD83C\uDDE6 Canada - SS 198.100.154.175:8080",
@@ -1764,6 +1763,7 @@
         "\uD83C\uDDE8\uD83C\uDDE6 Canada - SS 15.235.75.71:8388",
         "\uD83C\uDDE8\uD83C\uDDE6 Canada - SS 134.195.198.163:443",
         "\uD83C\uDDE8\uD83C\uDDE6 Canada - SS 15.235.57.6:8080",
+        "\uD83C\uDDE8\uD83C\uDDE6 Canada - SS 51.222.155.113:5601",
         "\uD83C\uDDE8\uD83C\uDDE6 Canada - SS 185.156.47.97:9443",
         "\uD83C\uDDE8\uD83C\uDDE6 Canada - SS 184.107.106.77:8388",
         "\uD83C\uDDE8\uD83C\uDDE6 Canada - SS 184.107.106.78:8388",
@@ -1783,8 +1783,8 @@
         "\uD83C\uDDE8\uD83C\uDDE6 Canada - VLESS 185.206.170.114:20184",
         "\uD83C\uDDE8\uD83C\uDDE6 Canada - VLESS 198.100.154.175:8080",
         "\uD83C\uDDE8\uD83C\uDDE6 Canada - SS 142.4.216.225:443",
-        "\uD83C\uDDE8\uD83C\uDDE6 Canada - HYSTERIA2 35.183.18.164:443",
         "\uD83C\uDDE8\uD83C\uDDE6 Canada - HYSTERIA2 15.223.183.81:443",
+        "\uD83C\uDDE8\uD83C\uDDE6 Canada - HYSTERIA2 15.223.63.10:443",
         "\uD83C\uDDE8\uD83C\uDDE6 Canada - TROJAN 51.161.35.200:443",
         "\uD83C\uDDE8\uD83C\uDDE6 Canada - SS 72.140.224.197:802",
         "\uD83C\uDDE8\uD83C\uDDE6 Canada - SS 51.161.118.38:805",
@@ -1846,6 +1846,7 @@
         "\uD83C\uDDE8\uD83C\uDDE6 Canada - VLESS 23.227.38.135:443",
         "\uD83C\uDDE8\uD83C\uDDE6 Canada - VLESS 44.31.62.2:80",
         "\uD83C\uDDE8\uD83C\uDDE6 Canada - VLESS 44.31.62.3:80",
+        "\uD83C\uDDE8\uD83C\uDDE6 Canada - VLESS 66.70.179.198:2053",
         "\uD83C\uDDE8\uD83C\uDDE6 Canada - VLESS 15.223.121.250:41087",
         "\uD83C\uDDE8\uD83C\uDDE6 Canada - VLESS 86.54.30.51:443",
         "\uD83C\uDDE8\uD83C\uDDE6 Canada - VLESS 74.48.98.173:46862",
@@ -1860,7 +1861,6 @@
         "\uD83C\uDDE8\uD83C\uDDE6 Canada - VLESS 140.238.158.238:443",
         "\uD83C\uDDE8\uD83C\uDDE6 Canada - VLESS 35.182.252.92:51072",
         "\uD83C\uDDE8\uD83C\uDDE6 Canada - VLESS 23.227.60.231:443",
-        "\uD83C\uDDE8\uD83C\uDDE6 Canada - VLESS 66.70.179.198:2053",
         "\uD83C\uDDE8\uD83C\uDDE6 Canada - VLESS 23.227.60.12:2096",
         "\uD83C\uDDE8\uD83C\uDDE6 Canada - VLESS 185.141.216.110:8443",
         "\uD83C\uDDE8\uD83C\uDDE6 Canada - VLESS 172.105.29.241:8031",

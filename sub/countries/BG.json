@@ -41,15 +41,6 @@
       "tls": true
     },
     {
-      "name": "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - VLESS 195.123.226.21:443",
-      "type": "vless",
-      "server": "195.123.226.21",
-      "port": 443,
-      "uuid": "6589c320-db68-43cd-a273-b46299bab355",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
-    },
-    {
       "name": "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - VLESS 170.168.43.28:443",
       "type": "vless",
       "server": "170.168.43.28",
@@ -65,14 +56,6 @@
       "port": 9054,
       "cipher": "auto",
       "password": ""
-    },
-    {
-      "name": "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - TROJAN 185.141.60.248:8443",
-      "type": "trojan",
-      "server": "185.141.60.248",
-      "port": 8443,
-      "password": "96Kz7fDeXH61D1-Cmab2ohzNr5FkyhFY",
-      "tls": true
     },
     {
       "name": "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - VLESS 45.9.156.24:443",
@@ -111,6 +94,15 @@
       "flow": ""
     },
     {
+      "name": "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - VLESS 195.123.226.21:443",
+      "type": "vless",
+      "server": "195.123.226.21",
+      "port": 443,
+      "uuid": "6589c320-db68-43cd-a273-b46299bab355",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
       "name": "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - VLESS 192.145.31.5:443",
       "type": "vless",
       "server": "192.145.31.5",
@@ -138,25 +130,9 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "name": "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - SS 170.168.43.28:443",
+      "name": "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - SS 195.123.226.21:443",
       "type": "ss",
-      "server": "170.168.43.28",
-      "port": 443,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - SS 217.217.227.95:443",
-      "type": "ss",
-      "server": "217.217.227.95",
-      "port": 443,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - SS 95.164.47.60:443",
-      "type": "ss",
-      "server": "95.164.47.60",
+      "server": "195.123.226.21",
       "port": 443,
       "cipher": "auto",
       "password": ""
@@ -179,9 +155,17 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - SS 195.123.226.21:443",
+      "name": "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - SS 95.164.47.60:443",
       "type": "ss",
-      "server": "195.123.226.21",
+      "server": "95.164.47.60",
+      "port": 443,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - SS 217.217.227.95:443",
+      "type": "ss",
+      "server": "217.217.227.95",
       "port": 443,
       "cipher": "auto",
       "password": ""
@@ -508,6 +492,15 @@
       "password": ""
     },
     {
+      "name": "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - VLESS 187.54.4.48:443",
+      "type": "vless",
+      "server": "187.54.4.48",
+      "port": 443,
+      "uuid": "7e26882b-1f84-4ecb-ae14-94d49aad5374",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
       "name": "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - VLESS 103.249.134.29:443",
       "type": "vless",
       "server": "103.249.134.29",
@@ -750,6 +743,14 @@
       "tls": true
     },
     {
+      "name": "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - TROJAN 185.141.60.248:8443",
+      "type": "trojan",
+      "server": "185.141.60.248",
+      "port": 8443,
+      "password": "96Kz7fDeXH61D1-Cmab2ohzNr5FkyhFY",
+      "tls": true
+    },
+    {
       "name": "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - SS 95.164.113.153:5669",
       "type": "ss",
       "server": "95.164.113.153",
@@ -838,6 +839,14 @@
       "port": 443,
       "cipher": "auto",
       "password": ""
+    },
+    {
+      "name": "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - SS 170.168.43.28:443",
+      "type": "ss",
+      "server": "170.168.43.28",
+      "port": 443,
+      "cipher": "auto",
+      "password": ""
     }
   ],
   "proxy_groups": [
@@ -849,23 +858,21 @@
         "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - VLESS 89.44.197.77:15946",
         "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - SS 95.164.36.192:64751",
         "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - TROJAN 95.164.33.62:443",
-        "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - VLESS 195.123.226.21:443",
         "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - VLESS 170.168.43.28:443",
         "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - SS 213.183.63.60:9054",
-        "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - TROJAN 185.141.60.248:8443",
         "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - VLESS 45.9.156.24:443",
         "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - VLESS 45.9.156.27:443",
         "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - VLESS 45.9.156.42:443",
         "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - VLESS 217.217.227.95:443",
+        "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - VLESS 195.123.226.21:443",
         "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - VLESS 192.145.31.5:443",
         "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - VLESS 87.120.92.68:443",
         "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - VLESS 185.82.219.152:443",
-        "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - SS 170.168.43.28:443",
-        "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - SS 217.217.227.95:443",
-        "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - SS 95.164.47.60:443",
+        "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - SS 195.123.226.21:443",
         "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - VLESS 95.164.47.60:443",
         "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - SS 194.68.225.104:989",
-        "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - SS 195.123.226.21:443",
+        "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - SS 95.164.47.60:443",
+        "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - SS 217.217.227.95:443",
         "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - HYSTERIA2 87.121.112.83:443",
         "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - SS 89.44.197.181:31348",
         "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - SS 95.164.116.33:443",
@@ -906,6 +913,7 @@
         "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - SS 95.164.68.37:8443",
         "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - SS 83.143.113.26:443",
         "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - SS 87.120.92.150:8443",
+        "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - VLESS 187.54.4.48:443",
         "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - VLESS 103.249.134.29:443",
         "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - VLESS 108.165.233.223:443",
         "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - VLESS 13.140.29.144:2087",
@@ -933,6 +941,7 @@
         "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - VLESS 5.253.66.203:443",
         "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - VLESS 87.120.216.144:443",
         "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - TROJAN 146.75.0.242:80",
+        "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - TROJAN 185.141.60.248:8443",
         "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - SS 95.164.113.153:5669",
         "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - SS 95.164.113.198:53829",
         "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - VLESS 178.239.125.31:39735",
@@ -943,7 +952,8 @@
         "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - SS 95.164.68.37:443",
         "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - SS 87.120.92.186:2087",
         "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - SS 213.183.63.60:9061",
-        "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - SS 95.164.36.59:443"
+        "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - SS 95.164.36.59:443",
+        "\uD83C\uDDE7\uD83C\uDDEC Bulgaria - SS 170.168.43.28:443"
       ],
       "url": "http://cp.cloudflare.com/generate_204",
       "interval": 300,

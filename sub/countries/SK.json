@@ -26,14 +26,12 @@
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDF8\uD83C\uDDF0 Slovakia - VMESS 178.83.150.6:11371",
-      "type": "vmess",
-      "server": "178.83.150.6",
-      "port": 11371,
-      "uuid": "",
-      "alterId": 0,
+      "name": "\uD83C\uDDF8\uD83C\uDDF0 Slovakia - SS 178.83.150.7:52014",
+      "type": "ss",
+      "server": "178.83.150.7",
+      "port": 52014,
       "cipher": "auto",
-      "tls": true
+      "password": ""
     },
     {
       "name": "\uD83C\uDDF8\uD83C\uDDF0 Slovakia - VMESS 178.83.150.8:1270",
@@ -46,12 +44,14 @@
       "tls": true
     },
     {
-      "name": "\uD83C\uDDF8\uD83C\uDDF0 Slovakia - SS 178.83.150.7:52014",
-      "type": "ss",
-      "server": "178.83.150.7",
-      "port": 52014,
+      "name": "\uD83C\uDDF8\uD83C\uDDF0 Slovakia - VMESS 178.83.150.6:11371",
+      "type": "vmess",
+      "server": "178.83.150.6",
+      "port": 11371,
+      "uuid": "",
+      "alterId": 0,
       "cipher": "auto",
-      "password": ""
+      "tls": true
     },
     {
       "name": "\uD83C\uDDF8\uD83C\uDDF0 Slovakia - SS 188.123.123.133:989",
@@ -88,6 +88,15 @@
       "password": ""
     },
     {
+      "name": "\uD83C\uDDF8\uD83C\uDDF0 Slovakia - VLESS 178.83.150.16:52014",
+      "type": "vless",
+      "server": "178.83.150.16",
+      "port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
       "name": "\uD83C\uDDF8\uD83C\uDDF0 Slovakia - SS 178.83.150.8:1270",
       "type": "ss",
       "server": "178.83.150.8",
@@ -111,15 +120,16 @@
       "proxies": [
         "\uD83C\uDDF8\uD83C\uDDF0 Slovakia - VLESS 178.83.150.7:52014",
         "\uD83C\uDDF8\uD83C\uDDF0 Slovakia - VLESS 196.245.153.104:443",
-        "\uD83C\uDDF8\uD83C\uDDF0 Slovakia - VMESS 178.83.150.6:11371",
-        "\uD83C\uDDF8\uD83C\uDDF0 Slovakia - VMESS 178.83.150.8:1270",
         "\uD83C\uDDF8\uD83C\uDDF0 Slovakia - SS 178.83.150.7:52014",
+        "\uD83C\uDDF8\uD83C\uDDF0 Slovakia - VMESS 178.83.150.8:1270",
+        "\uD83C\uDDF8\uD83C\uDDF0 Slovakia - VMESS 178.83.150.6:11371",
         "\uD83C\uDDF8\uD83C\uDDF0 Slovakia - SS 188.123.123.133:989",
         "\uD83C\uDDF8\uD83C\uDDF0 Slovakia - HY2 5.35.103.44:4380",
         "\uD83C\uDDF8\uD83C\uDDF0 Slovakia - HY2 5.35.103.66:4380",
         "\uD83C\uDDF8\uD83C\uDDF0 Slovakia - VLESS 86.110.243.171:25449",
         "\uD83C\uDDF8\uD83C\uDDF0 Slovakia - VLESS 196.245.153.156:443",
         "\uD83C\uDDF8\uD83C\uDDF0 Slovakia - SS 217.79.119.67:19999",
+        "\uD83C\uDDF8\uD83C\uDDF0 Slovakia - VLESS 178.83.150.16:52014",
         "\uD83C\uDDF8\uD83C\uDDF0 Slovakia - SS 178.83.150.8:1270",
         "\uD83C\uDDF8\uD83C\uDDF0 Slovakia - SS 178.83.150.6:11371"
       ],

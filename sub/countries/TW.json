@@ -80,6 +80,15 @@
       "tls": true
     },
     {
+      "name": "\uD83C\uDDF9\uD83C\uDDFC Taiwan - VLESS 59.125.69.22:443",
+      "type": "vless",
+      "server": "59.125.69.22",
+      "port": 443,
+      "uuid": "c1c04450-bf71-4049-ad0c-9cf6d94d9f1f",
+      "tls": true,
+      "flow": ""
+    },
+    {
       "name": "\uD83C\uDDF9\uD83C\uDDFC Taiwan - SS 36.224.152.189:50099",
       "type": "ss",
       "server": "36.224.152.189",
@@ -431,15 +440,6 @@
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDF9\uD83C\uDDFC Taiwan - VLESS 59.125.69.22:443",
-      "type": "vless",
-      "server": "59.125.69.22",
-      "port": 443,
-      "uuid": "c1c04450-bf71-4049-ad0c-9cf6d94d9f1f",
-      "tls": true,
-      "flow": ""
-    },
-    {
       "name": "\uD83C\uDDF9\uD83C\uDDFC Taiwan - SS 111.248.88.150:50099",
       "type": "ss",
       "server": "111.248.88.150",
@@ -504,14 +504,6 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDF9\uD83C\uDDFC Taiwan - TROJAN 85.237.207.141:443",
-      "type": "trojan",
-      "server": "85.237.207.141",
-      "port": 443,
-      "password": "918cca0d-641f-4160-b3d2-1e48c15d1dd0",
-      "tls": true
-    },
-    {
       "name": "\uD83C\uDDF9\uD83C\uDDFC Taiwan - VLESS 212.115.55.109:9421",
       "type": "vless",
       "server": "212.115.55.109",
@@ -544,6 +536,14 @@
       "port": 36633,
       "cipher": "auto",
       "password": ""
+    },
+    {
+      "name": "\uD83C\uDDF9\uD83C\uDDFC Taiwan - TROJAN 85.237.207.141:443",
+      "type": "trojan",
+      "server": "85.237.207.141",
+      "port": 443,
+      "password": "918cca0d-641f-4160-b3d2-1e48c15d1dd0",
+      "tls": true
     }
   ],
   "proxy_groups": [
@@ -560,11 +560,12 @@
         "\uD83C\uDDF9\uD83C\uDDFC Taiwan - SS 136.176.200.9:19999",
         "\uD83C\uDDF9\uD83C\uDDFC Taiwan - TROJAN 211.72.35.158:3389",
         "\uD83C\uDDF9\uD83C\uDDFC Taiwan - TROJAN 211.72.35.156:3389",
+        "\uD83C\uDDF9\uD83C\uDDFC Taiwan - VLESS 59.125.69.22:443",
         "\uD83C\uDDF9\uD83C\uDDFC Taiwan - SS 36.224.152.189:50099",
         "\uD83C\uDDF9\uD83C\uDDFC Taiwan - HY2 103.115.109.49:443",
         "\uD83C\uDDF9\uD83C\uDDFC Taiwan - SS 136.176.200.18:19999",
-        "\uD83C\uDDF9\uD83C\uDDFC Taiwan - HYSTERIA2 160.187.100.109:443",
         "\uD83C\uDDF9\uD83C\uDDFC Taiwan - HY2 160.187.100.109:443",
+        "\uD83C\uDDF9\uD83C\uDDFC Taiwan - HYSTERIA2 160.187.100.109:443",
         "\uD83C\uDDF9\uD83C\uDDFC Taiwan - HYSTERIA2 103.115.109.49:443",
         "\uD83C\uDDF9\uD83C\uDDFC Taiwan - TROJAN 36.231.122.107:443",
         "\uD83C\uDDF9\uD83C\uDDFC Taiwan - SS 103.177.33.180:443",
@@ -639,7 +640,6 @@
         "\uD83C\uDDF9\uD83C\uDDFC Taiwan - VLESS 203.69.248.40:10443",
         "\uD83C\uDDF9\uD83C\uDDFC Taiwan - VLESS 220.128.110.108:43",
         "\uD83C\uDDF9\uD83C\uDDFC Taiwan - VLESS 220.130.58.230:443",
-        "\uD83C\uDDF9\uD83C\uDDFC Taiwan - VLESS 59.125.69.22:443",
         "\uD83C\uDDF9\uD83C\uDDFC Taiwan - SS 111.248.88.150:50099",
         "\uD83C\uDDF9\uD83C\uDDFC Taiwan - SS 36.230.36.180:50099",
         "\uD83C\uDDF9\uD83C\uDDFC Taiwan - TROJAN 211.76.176.99:19128",
@@ -648,11 +648,11 @@
         "\uD83C\uDDF9\uD83C\uDDFC Taiwan - SS 203.69.248.40:10443",
         "\uD83C\uDDF9\uD83C\uDDFC Taiwan - SS 220.128.110.108:43",
         "\uD83C\uDDF9\uD83C\uDDFC Taiwan - SS 220.130.58.230:443",
-        "\uD83C\uDDF9\uD83C\uDDFC Taiwan - TROJAN 85.237.207.141:443",
         "\uD83C\uDDF9\uD83C\uDDFC Taiwan - VLESS 212.115.55.109:9421",
         "\uD83C\uDDF9\uD83C\uDDFC Taiwan - VLESS 61.220.41.143:36633",
         "\uD83C\uDDF9\uD83C\uDDFC Taiwan - SS 212.115.55.109:9421",
-        "\uD83C\uDDF9\uD83C\uDDFC Taiwan - SS 61.220.41.143:36633"
+        "\uD83C\uDDF9\uD83C\uDDFC Taiwan - SS 61.220.41.143:36633",
+        "\uD83C\uDDF9\uD83C\uDDFC Taiwan - TROJAN 85.237.207.141:443"
       ],
       "url": "http://cp.cloudflare.com/generate_204",
       "interval": 300,

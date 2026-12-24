@@ -8,12 +8,20 @@
   "external_controller": "127.0.0.1:9090",
   "proxies": [
     {
-      "name": "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - TROJAN 45.130.125.75:443",
+      "name": "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - TROJAN 45.130.125.32:443",
       "type": "trojan",
-      "server": "45.130.125.75",
+      "server": "45.130.125.32",
       "port": 443,
       "password": "humanity",
       "tls": true
+    },
+    {
+      "name": "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - SS 23.92.127.133:989",
+      "type": "ss",
+      "server": "23.92.127.133",
+      "port": 989,
+      "cipher": "auto",
+      "password": ""
     },
     {
       "name": "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - TROJAN 45.128.76.242:443",
@@ -40,15 +48,6 @@
       "uuid": "406d8436-0eb9-4eb2-84fb-960e076ffba6",
       "tls": true,
       "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 45.197.134.49:8443",
-      "type": "vless",
-      "server": "45.197.134.49",
-      "port": 8443,
-      "uuid": "4fdec620-73bb-40a7-a8d5-2570a59f1832",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
     },
     {
       "name": "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 154.197.64.30:8880",
@@ -105,6 +104,15 @@
       "flow": ""
     },
     {
+      "name": "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 45.95.96.149:443",
+      "type": "vless",
+      "server": "45.95.96.149",
+      "port": 443,
+      "uuid": "b58cef94-253b-4553-ae0b-a9c222da4a7a",
+      "tls": true,
+      "flow": ""
+    },
+    {
       "name": "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 45.145.56.45:443",
       "type": "vless",
       "server": "45.145.56.45",
@@ -150,15 +158,6 @@
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 196.240.125.227:8443",
-      "type": "vless",
-      "server": "196.240.125.227",
-      "port": 8443,
-      "uuid": "fedcf544-dc4f-4160-affc-d6aa35fc7e58",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
-    },
-    {
       "name": "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 155.212.240.147:2087",
       "type": "vless",
       "server": "155.212.240.147",
@@ -194,6 +193,33 @@
       "flow": ""
     },
     {
+      "name": "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 196.196.148.85:443",
+      "type": "vless",
+      "server": "196.196.148.85",
+      "port": 443,
+      "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+      "tls": true,
+      "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 196.240.181.22:443",
+      "type": "vless",
+      "server": "196.240.181.22",
+      "port": 443,
+      "uuid": "63752397-93b6-4508-960e-d02af372e220",
+      "tls": true,
+      "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 45.197.134.49:8443",
+      "type": "vless",
+      "server": "45.197.134.49",
+      "port": 8443,
+      "uuid": "4fdec620-73bb-40a7-a8d5-2570a59f1832",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
       "name": "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 196.196.148.227:443",
       "type": "vless",
       "server": "196.196.148.227",
@@ -216,6 +242,15 @@
       "server": "154.83.159.14",
       "port": 8443,
       "uuid": "0047a8bc-0025-4d45-899b-c75c669f3ede",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 196.240.125.227:8443",
+      "type": "vless",
+      "server": "196.240.125.227",
+      "port": 8443,
+      "uuid": "fedcf544-dc4f-4160-affc-d6aa35fc7e58",
       "tls": true,
       "flow": "xtls-rprx-vision"
     },
@@ -615,6 +650,14 @@
       "server": "45.196.29.216",
       "port": 2096,
       "password": "ttfang",
+      "tls": true
+    },
+    {
+      "name": "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - TROJAN 45.130.125.75:443",
+      "type": "trojan",
+      "server": "45.130.125.75",
+      "port": 443,
+      "password": "x5cDfADabj",
       "tls": true
     },
     {
@@ -1032,15 +1075,6 @@
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 196.196.148.85:443",
-      "type": "vless",
-      "server": "196.196.148.85",
-      "port": 443,
-      "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
-      "tls": true,
-      "flow": ""
-    },
-    {
       "name": "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 196.245.52.178:443",
       "type": "vless",
       "server": "196.245.52.178",
@@ -1328,14 +1362,6 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - SS 23.92.127.134:989",
-      "type": "ss",
-      "server": "23.92.127.134",
-      "port": 989,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
       "name": "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 45.130.125.76:2053",
       "type": "vless",
       "server": "45.130.125.76",
@@ -1363,22 +1389,13 @@
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 196.196.148.63:443",
-      "type": "vless",
-      "server": "196.196.148.63",
-      "port": 443,
-      "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
-      "tls": true,
-      "flow": ""
-    },
-    {
       "name": "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 196.196.149.4:443",
       "type": "vless",
       "server": "196.196.149.4",
       "port": 443,
       "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
       "tls": true,
-      "flow": ""
+      "flow": "xtls-rprx-vision"
     },
     {
       "name": "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 196.242.3.52:443",
@@ -1390,13 +1407,13 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "name": "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 196.196.148.187:443",
+      "name": "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 196.196.148.63:443",
       "type": "vless",
-      "server": "196.196.148.187",
+      "server": "196.196.148.63",
       "port": 443,
-      "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
+      "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
       "tls": true,
-      "flow": "xtls-rprx-vision"
+      "flow": ""
     },
     {
       "name": "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 5.157.10.250:443",
@@ -1531,15 +1548,6 @@
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 196.196.148.247:443",
-      "type": "vless",
-      "server": "196.196.148.247",
-      "port": 443,
-      "uuid": "d667b167-9fb1-46b9-a1fc-0893028bc8da",
-      "tls": true,
-      "flow": ""
-    },
-    {
       "name": "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 179.255.176.26:20113",
       "type": "vless",
       "server": "179.255.176.26",
@@ -1549,11 +1557,11 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "name": "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 45.145.56.134:443",
+      "name": "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 45.130.125.107:443",
       "type": "vless",
-      "server": "45.145.56.134",
+      "server": "45.130.125.107",
       "port": 443,
-      "uuid": "881ae950-6a86-491e-aa90-7087d243637c",
+      "uuid": "bdf97c06-ae1f-47e9-b47a-9d9ff47b5820",
       "tls": true,
       "flow": ""
     },
@@ -1572,15 +1580,6 @@
       "server": "196.240.4.19",
       "port": 443,
       "uuid": "ef99acd0-1bef-4d4a-a79d-d0431a3e32f6",
-      "tls": true,
-      "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 45.130.125.107:443",
-      "type": "vless",
-      "server": "45.130.125.107",
-      "port": 443,
-      "uuid": "bdf97c06-ae1f-47e9-b47a-9d9ff47b5820",
       "tls": true,
       "flow": ""
     },
@@ -1630,14 +1629,6 @@
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - TROJAN 45.130.125.32:443",
-      "type": "trojan",
-      "server": "45.130.125.32",
-      "port": 443,
-      "password": "humanity",
-      "tls": true
-    },
-    {
       "name": "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - TROJAN 156.226.174.41:3232",
       "type": "trojan",
       "server": "156.226.174.41",
@@ -1672,11 +1663,29 @@
       "flow": "xtls-rprx-vision"
     },
     {
+      "name": "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 45.145.56.134:443",
+      "type": "vless",
+      "server": "45.145.56.134",
+      "port": 443,
+      "uuid": "881ae950-6a86-491e-aa90-7087d243637c",
+      "tls": true,
+      "flow": ""
+    },
+    {
       "name": "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 45.130.125.160:2096",
       "type": "vless",
       "server": "45.130.125.160",
       "port": 2096,
       "uuid": "a5323cba-7ba7-4e10-87f5-a49fd2c4f4c0",
+      "tls": true,
+      "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 196.196.148.247:443",
+      "type": "vless",
+      "server": "196.196.148.247",
+      "port": 443,
+      "uuid": "d667b167-9fb1-46b9-a1fc-0893028bc8da",
       "tls": true,
       "flow": ""
     },
@@ -1863,30 +1872,34 @@
       "name": "AUTO",
       "type": "url-test",
       "proxies": [
-        "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - TROJAN 45.130.125.75:443",
+        "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - TROJAN 45.130.125.32:443",
+        "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - SS 23.92.127.133:989",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - TROJAN 45.128.76.242:443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 45.195.111.108:443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 45.130.125.160:443",
-        "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 45.197.134.49:8443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 154.197.64.30:8880",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 154.197.75.40:8880",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 45.130.125.158:443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 45.130.125.66:443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 45.130.125.6:443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 45.130.125.76:8443",
+        "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 45.95.96.149:443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 45.145.56.45:443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 45.95.96.236:443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 201.4.100.9:443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 45.130.125.0:443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 45.130.125.76:2096",
-        "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 196.240.125.227:8443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 155.212.240.147:2087",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - SS 45.207.207.25:443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 45.130.125.126:443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 45.130.125.201:80",
+        "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 196.196.148.85:443",
+        "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 196.240.181.22:443",
+        "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 45.197.134.49:8443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 196.196.148.227:443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - SS 107.150.94.27:50024",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 154.83.159.14:8443",
+        "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 196.240.125.227:8443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 45.197.134.56:8443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - SS 45.145.56.45:443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 45.130.125.229:443",
@@ -1937,6 +1950,7 @@
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - TROJAN 45.130.125.194:2096",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - TROJAN 45.130.125.216:2096",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - TROJAN 45.196.29.216:2096",
+        "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - TROJAN 45.130.125.75:443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 154.83.159.9:8443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 45.130.125.96:8443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 45.197.134.50:8443",
@@ -1983,7 +1997,6 @@
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 154.197.75.211:443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 45.194.53.212:443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 45.194.53.216:443",
-        "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 196.196.148.85:443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 196.245.52.178:443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 45.130.125.69:8443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 154.211.8.47:2096",
@@ -2016,14 +2029,12 @@
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 156.243.83.167:443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 154.83.2.61:8443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - SS 154.83.2.61:8443",
-        "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - SS 23.92.127.134:989",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 45.130.125.76:2053",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 45.130.125.76:2086",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 45.130.125.69:2096",
-        "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 196.196.148.63:443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 196.196.149.4:443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 196.242.3.52:443",
-        "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 196.196.148.187:443",
+        "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 196.196.148.63:443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 5.157.10.250:443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 45.130.125.114:8443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 5.157.10.149:443",
@@ -2039,23 +2050,22 @@
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 196.240.6.122:443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 196.240.7.2:443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 196.240.7.3:443",
-        "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 196.196.148.247:443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 179.255.176.26:20113",
-        "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 45.145.56.134:443",
+        "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 45.130.125.107:443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 196.240.125.226:8443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 196.240.4.19:443",
-        "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 45.130.125.107:443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 196.240.4.28:443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 45.194.53.197:443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 196.240.6.121:443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 196.240.6.120:443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 80.253.249.245:8443",
-        "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - TROJAN 45.130.125.32:443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - TROJAN 156.226.174.41:3232",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - TROJAN 45.130.125.112:443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 156.238.18.221:8880",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 196.240.125.5:8443",
+        "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 45.145.56.134:443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 45.130.125.160:2096",
+        "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 196.196.148.247:443",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - VLESS 154.197.64.2:8880",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - SS 156.238.18.221:8880",
         "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - SS 196.240.125.5:8443",

@@ -8,13 +8,20 @@
   "external_controller": "127.0.0.1:9090",
   "proxies": [
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 92.242.165.83:7823",
-      "type": "vless",
-      "server": "92.242.165.83",
-      "port": 7823,
-      "uuid": "c0e3fd35-24cb-45c7-9526-868ec9916108",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 37.143.129.230:989",
+      "type": "ss",
+      "server": "37.143.129.230",
+      "port": 989,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 185.77.217.217:443",
+      "type": "ss",
+      "server": "185.77.217.217",
+      "port": 443,
+      "cipher": "auto",
+      "password": ""
     },
     {
       "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 92.242.165.51:7823",
@@ -26,20 +33,20 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 45.140.147.74:8880",
-      "type": "vless",
-      "server": "45.140.147.74",
-      "port": 8880,
-      "uuid": "df0680ca-e43c-498d-ed86-8e196eedd012",
-      "tls": true,
-      "flow": ""
-    },
-    {
       "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 45.15.154.100:880",
       "type": "vless",
       "server": "45.15.154.100",
       "port": 880,
       "uuid": "d19c6d19-0a6a-49a3-9b5a-497f67ca8212",
+      "tls": true,
+      "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 45.140.147.74:8880",
+      "type": "vless",
+      "server": "45.140.147.74",
+      "port": 8880,
+      "uuid": "df0680ca-e43c-498d-ed86-8e196eedd012",
       "tls": true,
       "flow": ""
     },
@@ -283,6 +290,15 @@
       "flow": "xtls-rprx-vision"
     },
     {
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 164.5.225.111:443",
+      "type": "vless",
+      "server": "164.5.225.111",
+      "port": 443,
+      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
       "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 131.123.13.93:443",
       "type": "vless",
       "server": "131.123.13.93",
@@ -360,6 +376,15 @@
       "server": "85.192.49.151",
       "port": 443,
       "uuid": "bb05f9d7-a3d1-4b81-a790-f6dba0301907",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 92.242.165.83:7823",
+      "type": "vless",
+      "server": "92.242.165.83",
+      "port": 7823,
+      "uuid": "c0e3fd35-24cb-45c7-9526-868ec9916108",
       "tls": true,
       "flow": "xtls-rprx-vision"
     },
@@ -517,13 +542,46 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 164.5.225.111:443",
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 2.56.179.86:1080",
+      "type": "ss",
+      "server": "2.56.179.86",
+      "port": 1080,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 2.56.179.86:880",
       "type": "vless",
-      "server": "164.5.225.111",
-      "port": 443,
-      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
+      "server": "2.56.179.86",
+      "port": 880,
+      "uuid": "004f2313-d484-48f6-9434-f8191d34a5bd",
+      "tls": true,
+      "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 31.76.30.224:8010",
+      "type": "ss",
+      "server": "31.76.30.224",
+      "port": 8010,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 164.138.2.35:8443",
+      "type": "vless",
+      "server": "164.138.2.35",
+      "port": 8443,
+      "uuid": "5d01aab9-4daf-4d0b-b4b7-467774895419",
       "tls": true,
       "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 107.149.35.18:19999",
+      "type": "ss",
+      "server": "107.149.35.18",
+      "port": 19999,
+      "cipher": "auto",
+      "password": ""
     },
     {
       "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 31.77.248.223:8443",
@@ -535,65 +593,12 @@
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 87.121.89.165:443",
-      "type": "vless",
-      "server": "87.121.89.165",
-      "port": 443,
-      "uuid": "7af8ad56-33ce-4f3d-ad15-ef32a71d67f7",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 31.76.30.224:8010",
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 45.15.154.100:880",
       "type": "ss",
-      "server": "31.76.30.224",
-      "port": 8010,
+      "server": "45.15.154.100",
+      "port": 880,
       "cipher": "auto",
       "password": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 92.242.165.196:7823",
-      "type": "vless",
-      "server": "92.242.165.196",
-      "port": 7823,
-      "uuid": "6c8cc366-d241-4996-b5ca-f2f014f188a3",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 138.124.184.223:8446",
-      "type": "vless",
-      "server": "138.124.184.223",
-      "port": 8446,
-      "uuid": "c7e6ab00-89dd-48b5-acf0-759eb3ade519",
-      "tls": true,
-      "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 45.15.155.221:1080",
-      "type": "ss",
-      "server": "45.15.155.221",
-      "port": 1080,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 193.233.23.187:4443",
-      "type": "vless",
-      "server": "193.233.23.187",
-      "port": 4443,
-      "uuid": "f3fc37d0-262c-4545-bfb6-89905405ed14",
-      "tls": true,
-      "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 31.76.8.248:443",
-      "type": "vless",
-      "server": "31.76.8.248",
-      "port": 443,
-      "uuid": "518235b3-9112-4d29-b047-0a2371fa2c6c",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
     },
     {
       "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 193.233.23.187:443",
@@ -605,164 +610,20 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 48.102.8.126:8443",
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 65.109.210.149:8080",
       "type": "vless",
-      "server": "48.102.8.126",
-      "port": 8443,
-      "uuid": "eb7bd084-cae5-4466-8045-8ea041e1fdf2",
-      "tls": true,
-      "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 2.26.52.146:2053",
-      "type": "vless",
-      "server": "2.26.52.146",
-      "port": 2053,
-      "uuid": "6cc640c4-6c30-47a0-92bb-e9b8251d188e",
-      "tls": true,
-      "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 107.149.35.18:19999",
-      "type": "ss",
-      "server": "107.149.35.18",
-      "port": 19999,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 152.234.218.131:8443",
-      "type": "vless",
-      "server": "152.234.218.131",
-      "port": 8443,
-      "uuid": "2fdf0aa3-2133-471b-a20e-c1abcf3fee74",
-      "tls": true,
-      "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - TROJAN 46.62.204.134:443",
-      "type": "trojan",
-      "server": "46.62.204.134",
-      "port": 443,
-      "password": "humanity",
-      "tls": true
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 213.176.65.115:8501",
-      "type": "ss",
-      "server": "213.176.65.115",
-      "port": 8501,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 131.123.13.93:443",
-      "type": "ss",
-      "server": "131.123.13.93",
-      "port": 443,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 217.217.247.248:443",
-      "type": "vless",
-      "server": "217.217.247.248",
-      "port": 443,
-      "uuid": "8ca5cbd3-ec16-4728-bedc-2bc0d82f0922",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 65.109.241.111:443",
-      "type": "vless",
-      "server": "65.109.241.111",
-      "port": 443,
-      "uuid": "990f5f4d-5568-4e0a-96bf-2d86270d8fbf",
-      "tls": true,
-      "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 95.216.160.158:443",
-      "type": "ss",
-      "server": "95.216.160.158",
-      "port": 443,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 65.109.28.164:443",
-      "type": "ss",
-      "server": "65.109.28.164",
-      "port": 443,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 157.180.30.213:36014",
-      "type": "vless",
-      "server": "157.180.30.213",
-      "port": 36014,
-      "uuid": "6af7e545-9d69-431a-ae9b-3181c81e13ec",
-      "tls": true,
-      "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 95.217.137.22:59917",
-      "type": "vless",
-      "server": "95.217.137.22",
-      "port": 59917,
-      "uuid": "eyJhZGQiOiJnaC1uZXR3b3JrLmF1dG9zIiwiYWlkIjoiMCIsImhvc3QiOiJibWkuaXIiLCJpZCI6IjQ2MTcxOTRkLWQ2ZDMtNDcwOS04ZGMwLWQyMjRiYjU2ZjQ0ZSIsIm5ldCI6InRjcCIsInBhdGgiOiIvU2VsbFZwblYycmF5X2JvdCIsInBvcnQiOiI0MDM3NyIsInBzIjoi2K3Yp9mw2Kzbmt264KOuIEBzb3NjdyIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoiaHR0cCIsInYiOiIyIn0=vless",
-      "tls": true,
-      "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 95.216.154.119:37265",
-      "type": "vless",
-      "server": "95.216.154.119",
-      "port": 37265,
-      "uuid": "eyJhZGQiOiJhZmMtNTguZi1zdWIueHl6IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVhZTU2MmNhLTBkYzEtNGFlYi1hMjVjLTFiZWE3NjkyNDgxNCIsIm5ldCI6IndzIiwicGF0aCI6Ii8iLCJwb3J0IjoiODA4MCIsInBzIjoi2qnYp9mG2KfZhCDZhdinIEB2cG5tYXNpIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiIiLCJ2IjoiMiJ9vmess",
-      "tls": true,
-      "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 65.109.210.149:8080",
-      "type": "ss",
       "server": "65.109.210.149",
       "port": 8080,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 95.216.183.164:22222",
-      "type": "vless",
-      "server": "95.216.183.164",
-      "port": 22222,
-      "uuid": "7dd31513-1779-4e6b-aa77-18011edeab47",
+      "uuid": "e103ec4c-8ce5-4ba4-b511-cd05008b9249",
       "tls": true,
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 185.79.138.71:448",
-      "type": "ss",
-      "server": "185.79.138.71",
-      "port": 448,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - TROJAN 144.31.182.130:443",
-      "type": "trojan",
-      "server": "144.31.182.130",
-      "port": 443,
-      "password": "humanity",
-      "tls": true
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 92.242.165.203:2053",
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 144.31.53.211:443",
       "type": "vless",
-      "server": "92.242.165.203",
-      "port": 2053,
-      "uuid": "aa07536e-ef14-4306-8baa-e7463a5f2bfe",
+      "server": "144.31.53.211",
+      "port": 443,
+      "uuid": "cb78e163-72ac-40ef-91a7-f75490b60484",
       "tls": true,
       "flow": "xtls-rprx-vision"
     },
@@ -776,56 +637,46 @@
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 213.176.92.148:4064",
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 95.216.5.254:50007",
       "type": "ss",
-      "server": "213.176.92.148",
-      "port": 4064,
+      "server": "95.216.5.254",
+      "port": 50007,
       "cipher": "auto",
       "password": ""
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 65.109.192.110:55953",
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 95.216.183.164:22222",
       "type": "vless",
-      "server": "65.109.192.110",
-      "port": 55953,
-      "uuid": "b5ee8f67-0f25-467b-aca4-01001f00d802",
+      "server": "95.216.183.164",
+      "port": 22222,
+      "uuid": "eyJhZGQiOiI5NS4yMTYuMTgzLjE2NCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiRGl2YXIuaXIiLCJpZCI6ImUwY2EwN2MzLTZiNGYtNDM5MS1kNmY1LTE2ZGFjMjY4ZjY0NyIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicG9ydCI6IjgwODAiLCJwcyI6IkBDb25maWdWMlJheU5HIPCfh6nwn4eqIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJodHRwIiwidiI6IjIifQ==vmess",
       "tls": true,
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 95.217.137.22:31772",
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 95.216.160.158:443",
+      "type": "ss",
+      "server": "95.216.160.158",
+      "port": 443,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 131.123.13.93:443",
+      "type": "ss",
+      "server": "131.123.13.93",
+      "port": 443,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 95.217.137.22:59917",
       "type": "vless",
       "server": "95.217.137.22",
-      "port": 31772,
-      "uuid": "fa48198a-f51d-4a53-fbd3-bcfd4d1b48e1",
+      "port": 59917,
+      "uuid": "eyJhZGQiOiJnaC1uZXR3b3JrLmF1dG9zIiwiYWlkIjoiMCIsImhvc3QiOiJibWkuaXIiLCJpZCI6IjQ2MTcxOTRkLWQ2ZDMtNDcwOS04ZGMwLWQyMjRiYjU2ZjQ0ZSIsIm5ldCI6InRjcCIsInBhdGgiOiIvU2VsbFZwblYycmF5X2JvdCIsInBvcnQiOiI0MDM3NyIsInBzIjoi2K3Yp9mw2Kzbmt264KOuIEBzb3NjdyIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoiaHR0cCIsInYiOiIyIn0=vless",
       "tls": true,
       "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 31.76.102.60:443",
-      "type": "vless",
-      "server": "31.76.102.60",
-      "port": 443,
-      "uuid": "ee18d188-14cc-417e-beb1-70e4add6d023",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 65.109.241.111:443",
-      "type": "ss",
-      "server": "65.109.241.111",
-      "port": 443,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 196.196.206.36:443",
-      "type": "vless",
-      "server": "196.196.206.36",
-      "port": 443,
-      "uuid": "ace33fb8-c593-4b17-8f72-f3359b6e9638",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
     },
     {
       "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 213.176.65.115:8501",
@@ -837,35 +688,45 @@
       "flow": ""
     },
     {
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 95.216.154.119:37265",
+      "type": "vless",
+      "server": "95.216.154.119",
+      "port": 37265,
+      "uuid": "eyJhZGQiOiI4LjIxOC4xNTAuMjkiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IjguMjE4LjE1MC4yOSIsImlkIjoiMmMzNzBiMDMtYzMyMi00ZGRjLTgxZjEtNjdhYzg0ZThkMDliIiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoiMzE1OTUiLCJwcyI6Itqp2KfZhtin2YQg2YXYpyBAdnBubWFzaSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoiaHR0cCIsInYiOiIyIn0=vmess",
+      "tls": true,
+      "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 65.109.241.111:443",
+      "type": "vless",
+      "server": "65.109.241.111",
+      "port": 443,
+      "uuid": "934943ff-bc93-4715-ed3c-c7b33cdedb40",
+      "tls": true,
+      "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 185.79.138.71:448",
+      "type": "ss",
+      "server": "185.79.138.71",
+      "port": 448,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 157.180.30.213:36014",
+      "type": "vless",
+      "server": "157.180.30.213",
+      "port": 36014,
+      "uuid": "6af7e545-9d69-431a-ae9b-3181c81e13ec",
+      "tls": true,
+      "flow": ""
+    },
+    {
       "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 65.109.192.110:55953",
       "type": "ss",
       "server": "65.109.192.110",
       "port": 55953,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 65.109.218.179:2083",
-      "type": "ss",
-      "server": "65.109.218.179",
-      "port": 2083,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 169.40.34.13:443",
-      "type": "vless",
-      "server": "169.40.34.13",
-      "port": 443,
-      "uuid": "3eb7419d-ce9f-000b-86c0-101332a6a2ee",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 83.143.112.79:443",
-      "type": "ss",
-      "server": "83.143.112.79",
-      "port": 443,
       "cipher": "auto",
       "password": ""
     },
@@ -879,30 +740,123 @@
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 95.216.5.254:50007",
-      "type": "ss",
-      "server": "95.216.5.254",
-      "port": 50007,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 65.109.210.149:8080",
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 95.217.137.22:31772",
       "type": "vless",
-      "server": "65.109.210.149",
-      "port": 8080,
-      "uuid": "e103ec4c-8ce5-4ba4-b511-cd05008b9249",
+      "server": "95.217.137.22",
+      "port": 31772,
+      "uuid": "fa48198a-f51d-4a53-fbd3-bcfd4d1b48e1",
       "tls": true,
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 144.31.150.140:443",
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 213.176.65.115:8501",
+      "type": "ss",
+      "server": "213.176.65.115",
+      "port": 8501,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 31.76.8.248:443",
       "type": "vless",
-      "server": "144.31.150.140",
+      "server": "31.76.8.248",
       "port": 443,
-      "uuid": "c071224a-5feb-417a-bb27-94980718e805",
+      "uuid": "518235b3-9112-4d29-b047-0a2371fa2c6c",
       "tls": true,
       "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 83.143.112.79:443",
+      "type": "ss",
+      "server": "83.143.112.79",
+      "port": 443,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 2.26.52.146:2053",
+      "type": "vless",
+      "server": "2.26.52.146",
+      "port": 2053,
+      "uuid": "6cc640c4-6c30-47a0-92bb-e9b8251d188e",
+      "tls": true,
+      "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 65.109.241.111:443",
+      "type": "ss",
+      "server": "65.109.241.111",
+      "port": 443,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - TROJAN 46.62.204.134:443",
+      "type": "trojan",
+      "server": "46.62.204.134",
+      "port": 443,
+      "password": "humanity",
+      "tls": true
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 65.109.192.110:55953",
+      "type": "vless",
+      "server": "65.109.192.110",
+      "port": 55953,
+      "uuid": "b5ee8f67-0f25-467b-aca4-01001f00d802",
+      "tls": true,
+      "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 138.124.184.223:8446",
+      "type": "vless",
+      "server": "138.124.184.223",
+      "port": 8446,
+      "uuid": "c7e6ab00-89dd-48b5-acf0-759eb3ade519",
+      "tls": true,
+      "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 31.76.102.60:443",
+      "type": "vless",
+      "server": "31.76.102.60",
+      "port": 443,
+      "uuid": "ee18d188-14cc-417e-beb1-70e4add6d023",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 65.109.210.149:8080",
+      "type": "ss",
+      "server": "65.109.210.149",
+      "port": 8080,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 217.217.247.248:443",
+      "type": "vless",
+      "server": "217.217.247.248",
+      "port": 443,
+      "uuid": "8ca5cbd3-ec16-4728-bedc-2bc0d82f0922",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 65.109.218.179:2083",
+      "type": "ss",
+      "server": "65.109.218.179",
+      "port": 2083,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 65.109.28.164:443",
+      "type": "ss",
+      "server": "65.109.28.164",
+      "port": 443,
+      "cipher": "auto",
+      "password": ""
     },
     {
       "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 95.217.243.42:443",
@@ -910,6 +864,32 @@
       "server": "95.217.243.42",
       "port": 443,
       "uuid": "1e9f5961-a660-46ed-c8ad-98461fea739c",
+      "tls": true,
+      "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - TROJAN 144.31.182.130:443",
+      "type": "trojan",
+      "server": "144.31.182.130",
+      "port": 443,
+      "password": "humanity",
+      "tls": true
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 196.196.206.36:443",
+      "type": "vless",
+      "server": "196.196.206.36",
+      "port": 443,
+      "uuid": "ace33fb8-c593-4b17-8f72-f3359b6e9638",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 193.233.23.187:4443",
+      "type": "vless",
+      "server": "193.233.23.187",
+      "port": 4443,
+      "uuid": "f3fc37d0-262c-4545-bfb6-89905405ed14",
       "tls": true,
       "flow": ""
     },
@@ -968,6 +948,14 @@
       "type": "ss",
       "server": "195.133.2.2",
       "port": 34898,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 45.15.155.221:1080",
+      "type": "ss",
+      "server": "45.15.155.221",
+      "port": 1080,
       "cipher": "auto",
       "password": ""
     },
@@ -1340,6 +1328,15 @@
       "flow": ""
     },
     {
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 92.242.165.196:7823",
+      "type": "vless",
+      "server": "92.242.165.196",
+      "port": 7823,
+      "uuid": "6c8cc366-d241-4996-b5ca-f2f014f188a3",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
+    },
+    {
       "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 31.207.5.73:443",
       "type": "vless",
       "server": "31.207.5.73",
@@ -1491,6 +1488,15 @@
       "uuid": "a7db48c8-f072-4dac-ac17-32eb6f04d11d",
       "tls": true,
       "flow": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 92.242.165.203:2053",
+      "type": "vless",
+      "server": "92.242.165.203",
+      "port": 2053,
+      "uuid": "aa07536e-ef14-4306-8baa-e7463a5f2bfe",
+      "tls": true,
+      "flow": "xtls-rprx-vision"
     },
     {
       "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 62.60.255.11:443",
@@ -1727,6 +1733,15 @@
       "flow": ""
     },
     {
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 48.102.8.126:8443",
+      "type": "vless",
+      "server": "48.102.8.126",
+      "port": 8443,
+      "uuid": "eb7bd084-cae5-4466-8045-8ea041e1fdf2",
+      "tls": true,
+      "flow": ""
+    },
+    {
       "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 185.109.21.54:11169",
       "type": "vless",
       "server": "185.109.21.54",
@@ -1878,14 +1893,6 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 45.15.154.100:880",
-      "type": "ss",
-      "server": "45.15.154.100",
-      "port": 880,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
       "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 45.144.52.23:443",
       "type": "vless",
       "server": "45.144.52.23",
@@ -1913,22 +1920,13 @@
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 164.138.2.35:8443",
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 65.109.185.243:443",
       "type": "vless",
-      "server": "164.138.2.35",
-      "port": 8443,
-      "uuid": "5d01aab9-4daf-4d0b-b4b7-467774895419",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 144.31.53.211:443",
-      "type": "vless",
-      "server": "144.31.53.211",
+      "server": "65.109.185.243",
       "port": 443,
-      "uuid": "cb78e163-72ac-40ef-91a7-f75490b60484",
+      "uuid": "27fb8d25-a21d-4e15-98b9-63d2ca718255",
       "tls": true,
-      "flow": "xtls-rprx-vision"
+      "flow": ""
     },
     {
       "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 185.212.149.7:52080",
@@ -2518,14 +2516,6 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 157.180.117.29:51011",
-      "type": "ss",
-      "server": "157.180.117.29",
-      "port": 51011,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
       "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 93.152.207.248:34242",
       "type": "ss",
       "server": "93.152.207.248",
@@ -2558,19 +2548,20 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 107.149.35.15:11371",
-      "type": "ss",
-      "server": "107.149.35.15",
-      "port": 11371,
-      "cipher": "auto",
-      "password": ""
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 37.27.31.124:80",
+      "type": "vless",
+      "server": "37.27.31.124",
+      "port": 80,
+      "uuid": "b04afcd6-16c6-430c-bdfb-273517fcde31",
+      "tls": true,
+      "flow": ""
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 185.42.163.5:8443",
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 45.89.107.223:443",
       "type": "vless",
-      "server": "185.42.163.5",
-      "port": 8443,
-      "uuid": "ce735eb1358947f38d5a554c1dcbab87",
+      "server": "45.89.107.223",
+      "port": 443,
+      "uuid": "acb30534-b06f-4629-b684-5fa712f3efd8",
       "tls": true,
       "flow": ""
     },
@@ -2584,9 +2575,9 @@
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 45.144.52.195:443",
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 45.144.53.18:443",
       "type": "vless",
-      "server": "45.144.52.195",
+      "server": "45.144.53.18",
       "port": 443,
       "uuid": "955d8dc7-5e3b-40ac-b2bb-bd8aa20fc7e6",
       "tls": true,
@@ -2602,22 +2593,22 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 95.216.140.41:44439",
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 45.15.162.212:8443",
       "type": "vless",
-      "server": "95.216.140.41",
-      "port": 44439,
-      "uuid": "6a2db678-6eea-4fd9-aa70-b264008bdd5d",
+      "server": "45.15.162.212",
+      "port": 8443,
+      "uuid": "700815ef3f0242af93ab59dec3d57626",
       "tls": true,
       "flow": ""
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 45.142.120.9:443",
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 178.17.53.248:8443",
       "type": "vless",
-      "server": "45.142.120.9",
-      "port": 443,
-      "uuid": "50414e45-4c5f-5a45-5553-3a16f3365f2c",
+      "server": "178.17.53.248",
+      "port": 8443,
+      "uuid": "669be00c-67b4-4b87-b08f-311c45abced2",
       "tls": true,
-      "flow": ""
+      "flow": "xtls-rprx-vision"
     },
     {
       "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 91.192.158.251:2066",
@@ -2629,22 +2620,13 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 5.222.38.50:4680",
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 144.31.150.19:443",
       "type": "vless",
-      "server": "5.222.38.50",
-      "port": 4680,
-      "uuid": "442a3ff4-fa21-45b8-b043-5f20cac365c0",
+      "server": "144.31.150.19",
+      "port": 443,
+      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
       "tls": true,
-      "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 65.109.228.235:45743",
-      "type": "vless",
-      "server": "65.109.228.235",
-      "port": 45743,
-      "uuid": "3c2e5f39-d738-40d4-929c-249ea568cb4a",
-      "tls": true,
-      "flow": ""
+      "flow": "xtls-rprx-vision"
     },
     {
       "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 212.87.222.53:443",
@@ -2673,15 +2655,6 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 144.31.150.19:443",
-      "type": "vless",
-      "server": "144.31.150.19",
-      "port": 443,
-      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
-    },
-    {
       "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 77.42.20.51:1085",
       "type": "vless",
       "server": "77.42.20.51",
@@ -2698,24 +2671,6 @@
       "uuid": "10b78ac4-d4ce-43d2-98c4-c62c96fcbdc2",
       "tls": true,
       "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 217.177.44.252:443",
-      "type": "vless",
-      "server": "217.177.44.252",
-      "port": 443,
-      "uuid": "17540a16-a0dd-5694-7e1e-14e281ccc032",
-      "tls": true,
-      "flow": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 177.3.214.49:443",
-      "type": "vless",
-      "server": "177.3.214.49",
-      "port": 443,
-      "uuid": "35484903-0498-47d5-ac77-696b84e06754",
-      "tls": true,
-      "flow": "xtls-rprx-vision"
     },
     {
       "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 213.108.23.184:443",
@@ -2743,15 +2698,6 @@
       "uuid": "616c7b3b-41f4-4038-88c6-d6fedd0ae4a7",
       "tls": true,
       "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 95.216.27.15:2054",
-      "type": "vless",
-      "server": "95.216.27.15",
-      "port": 2054,
-      "uuid": "68015e8f-7a89-458d-88e0-fb31d607c3e0",
-      "tls": true,
-      "flow": ""
     },
     {
       "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 65.109.199.174:443",
@@ -2797,15 +2743,6 @@
       "uuid": "a19335f2-5c93-46c0-94c1-ccb356df0d2a",
       "tls": true,
       "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 45.89.107.223:443",
-      "type": "vless",
-      "server": "45.89.107.223",
-      "port": 443,
-      "uuid": "acb30534-b06f-4629-b684-5fa712f3efd8",
-      "tls": true,
-      "flow": ""
     },
     {
       "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 65.108.58.248:443",
@@ -2896,14 +2833,6 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 144.31.150.19:443",
-      "type": "ss",
-      "server": "144.31.150.19",
-      "port": 443,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
       "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 77.42.20.51:1085",
       "type": "ss",
       "server": "77.42.20.51",
@@ -2915,14 +2844,6 @@
       "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 87.120.107.246:443",
       "type": "ss",
       "server": "87.120.107.246",
-      "port": 443,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 217.177.44.252:443",
-      "type": "ss",
-      "server": "217.177.44.252",
       "port": 443,
       "cipher": "auto",
       "password": ""
@@ -2947,22 +2868,6 @@
       "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 77.83.247.149:443",
       "type": "ss",
       "server": "77.83.247.149",
-      "port": 443,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 177.3.214.49:443",
-      "type": "ss",
-      "server": "177.3.214.49",
-      "port": 443,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 177.3.220.47:443",
-      "type": "ss",
-      "server": "177.3.220.47",
       "port": 443,
       "cipher": "auto",
       "password": ""
@@ -3048,10 +2953,10 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 95.216.27.15:2054",
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 107.149.35.16:52014",
       "type": "ss",
-      "server": "95.216.27.15",
-      "port": 2054,
+      "server": "107.149.35.16",
+      "port": 52014,
       "cipher": "auto",
       "password": ""
     },
@@ -3104,14 +3009,6 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 45.144.52.195:443",
-      "type": "ss",
-      "server": "45.144.52.195",
-      "port": 443,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
       "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 65.109.218.12:5050",
       "type": "ss",
       "server": "65.109.218.12",
@@ -3124,6 +3021,14 @@
       "type": "ss",
       "server": "103.71.22.26",
       "port": 443,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 109.172.54.170:8443",
+      "type": "ss",
+      "server": "109.172.54.170",
+      "port": 8443,
       "cipher": "auto",
       "password": ""
     },
@@ -3168,10 +3073,10 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 45.89.107.223:443",
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 92.242.165.203:2053",
       "type": "ss",
-      "server": "45.89.107.223",
-      "port": 443,
+      "server": "92.242.165.203",
+      "port": 2053,
       "cipher": "auto",
       "password": ""
     },
@@ -3248,14 +3153,6 @@
       "password": ""
     },
     {
-      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 46.62.152.237:8009",
-      "type": "ss",
-      "server": "46.62.152.237",
-      "port": 8009,
-      "cipher": "auto",
-      "password": ""
-    },
-    {
       "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 185.246.191.243:443",
       "type": "ss",
       "server": "185.246.191.243",
@@ -3267,6 +3164,14 @@
       "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 65.109.211.154:443",
       "type": "ss",
       "server": "65.109.211.154",
+      "port": 443,
+      "cipher": "auto",
+      "password": ""
+    },
+    {
+      "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 95.216.182.174:443",
+      "type": "ss",
+      "server": "95.216.182.174",
       "port": 443,
       "cipher": "auto",
       "password": ""
@@ -3373,10 +3278,11 @@
       "name": "AUTO",
       "type": "url-test",
       "proxies": [
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 92.242.165.83:7823",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 37.143.129.230:989",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 185.77.217.217:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 92.242.165.51:7823",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 45.140.147.74:8880",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 45.15.154.100:880",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 45.140.147.74:8880",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 213.176.92.148:40647",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - HYSTERIA2 31.76.80.69:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 65.109.214.14:3036",
@@ -3405,6 +3311,7 @@
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 31.76.30.224:8010",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 31.76.30.253:8010",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 157.180.81.207:443",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 164.5.225.111:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 131.123.13.93:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 62.238.39.20:8999",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 107.149.35.16:52014",
@@ -3414,6 +3321,7 @@
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 194.77.71.152:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 45.83.84.66:880",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 85.192.49.151:443",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 92.242.165.83:7823",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 66.151.34.234:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 138.124.184.223:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 217.60.134.38:443",
@@ -3431,55 +3339,50 @@
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 135.181.41.45:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 65.109.238.140:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 78.17.116.201:443",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 164.5.225.111:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - HYSTERIA2 31.76.30.97:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - HYSTERIA2 78.17.187.184:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - HYSTERIA2 138.124.0.168:8080",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 31.77.248.223:8443",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 87.121.89.165:443",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 2.56.179.86:1080",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 2.56.179.86:880",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 31.76.30.224:8010",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 92.242.165.196:7823",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 138.124.184.223:8446",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 45.15.155.221:1080",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 193.233.23.187:4443",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 31.76.8.248:443",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 193.233.23.187:443",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 48.102.8.126:8443",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 2.26.52.146:2053",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 164.138.2.35:8443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 107.149.35.18:19999",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 152.234.218.131:8443",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - TROJAN 46.62.204.134:443",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 213.176.65.115:8501",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 131.123.13.93:443",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 217.217.247.248:443",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 65.109.241.111:443",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 95.216.160.158:443",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 65.109.28.164:443",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 157.180.30.213:36014",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 95.217.137.22:59917",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 95.216.154.119:37265",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 65.109.210.149:8080",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 95.216.183.164:22222",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 185.79.138.71:448",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - TROJAN 144.31.182.130:443",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 92.242.165.203:2053",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 65.21.144.96:50125",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 213.176.92.148:4064",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 65.109.192.110:55953",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 95.217.137.22:31772",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 31.76.102.60:443",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 65.109.241.111:443",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 196.196.206.36:443",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 213.176.65.115:8501",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 65.109.192.110:55953",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 65.109.218.179:2083",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 169.40.34.13:443",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 83.143.112.79:443",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 65.109.218.179:2083",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 95.216.5.254:50007",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 31.77.248.223:8443",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 45.15.154.100:880",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 193.233.23.187:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 65.109.210.149:8080",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 144.31.150.140:443",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 144.31.53.211:443",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 65.21.144.96:50125",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 95.216.5.254:50007",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 95.216.183.164:22222",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 95.216.160.158:443",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 131.123.13.93:443",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 95.217.137.22:59917",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 213.176.65.115:8501",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 95.216.154.119:37265",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 65.109.241.111:443",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 185.79.138.71:448",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 157.180.30.213:36014",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 65.109.192.110:55953",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 65.109.218.179:2083",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 95.217.137.22:31772",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 213.176.65.115:8501",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 31.76.8.248:443",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 83.143.112.79:443",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 2.26.52.146:2053",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 65.109.241.111:443",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - TROJAN 46.62.204.134:443",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 65.109.192.110:55953",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 138.124.184.223:8446",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 31.76.102.60:443",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 65.109.210.149:8080",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 217.217.247.248:443",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 65.109.218.179:2083",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 65.109.28.164:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 95.217.243.42:443",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - TROJAN 144.31.182.130:443",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 196.196.206.36:443",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 193.233.23.187:4443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - HYSTERIA2 46.62.152.236:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - HYSTERIA2 31.76.21.209:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - HYSTERIA2 92.42.102.225:443",
@@ -3496,6 +3399,7 @@
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 185.193.102.7:57456",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 193.47.60.186:28687",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 195.133.2.2:34898",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 45.15.155.221:1080",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 185.204.1.253:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 45.83.84.66:1080",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 62.60.255.11:8388",
@@ -3538,6 +3442,7 @@
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 83.147.192.71:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 83.147.216.182:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 157.180.123.25:443",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 92.242.165.196:7823",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 31.207.5.73:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 37.27.240.154:42538",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 45.142.120.5:443",
@@ -3555,6 +3460,7 @@
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 64.188.80.250:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 45.144.53.166:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 196.196.203.58:443",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 92.242.165.203:2053",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 62.60.255.11:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 65.109.182.239:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 92.63.224.18:443",
@@ -3581,6 +3487,7 @@
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 64.188.74.220:7443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 64.188.74.220:8443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 45.14.245.43:443",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 48.102.8.126:8443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 185.109.21.54:11169",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 45.142.120.124:2053",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 45.142.120.157:2053",
@@ -3598,12 +3505,10 @@
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 65.109.171.80:8880",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 65.109.178.142:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 107.149.35.9:19999",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 45.15.154.100:880",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 45.144.52.23:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 45.15.162.178:33826",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 195.133.2.45:26048",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 164.138.2.35:8443",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 144.31.53.211:443",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 65.109.185.243:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 185.212.149.7:52080",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 185.212.149.7:2053",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 77.83.247.207:18285",
@@ -3671,39 +3576,32 @@
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 65.109.211.154:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 95.217.233.18:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 2.56.176.23:4533",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 157.180.117.29:51011",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 93.152.207.248:34242",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 45.15.162.208:17499",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 45.15.162.92:64351",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 107.149.35.6:11371",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 107.149.35.15:11371",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 185.42.163.5:8443",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 37.27.31.124:80",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 45.89.107.223:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 65.109.184.41:44046",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 45.144.52.195:443",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 45.144.53.18:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 2.26.191.219:443",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 95.216.140.41:44439",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 45.142.120.9:443",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 45.15.162.212:8443",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 178.17.53.248:8443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 91.192.158.251:2066",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 5.222.38.50:4680",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 65.109.228.235:45743",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 144.31.150.19:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 212.87.222.53:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - TROJAN 31.77.138.59:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 142.228.52.45:443",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 144.31.150.19:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 77.42.20.51:1085",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 87.120.107.246:443",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 217.177.44.252:443",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 177.3.214.49:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 213.108.23.184:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 65.109.193.102:9090",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 138.124.15.231:443",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 95.216.27.15:2054",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 65.109.199.174:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 89.125.114.9:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 152.233.71.81:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 103.71.22.26:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 142.228.52.44:443",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 45.89.107.223:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 65.108.58.248:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 65.109.221.182:46000",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 144.31.182.244:443",
@@ -3714,15 +3612,11 @@
         "\uD83C\uDDEB\uD83C\uDDEE Finland - VLESS 95.85.251.93:8443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 142.228.52.45:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 177.202.69.225:443",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 144.31.150.19:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 77.42.20.51:1085",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 87.120.107.246:443",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 217.177.44.252:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 62.238.32.25:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 45.88.12.152:2083",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 77.83.247.149:443",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 177.3.214.49:443",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 177.3.220.47:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 31.76.30.253:8010",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 87.58.148.202:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 144.31.27.215:43000",
@@ -3733,22 +3627,22 @@
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 2.26.3.81:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 138.124.15.231:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 87.58.149.117:443",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 95.216.27.15:2054",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 107.149.35.16:52014",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 65.109.199.174:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 92.242.165.196:7823",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 89.125.114.9:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 152.233.71.81:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 217.217.247.246:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 65.108.3.59:443",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 45.144.52.195:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 65.109.218.12:5050",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 103.71.22.26:443",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 109.172.54.170:8443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 65.109.184.41:44046",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 95.217.233.18:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 185.103.110.66:18280",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 185.239.141.248:8388",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 142.228.52.44:443",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 45.89.107.223:443",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 92.242.165.203:2053",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 196.196.206.36:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 65.108.58.248:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 65.109.221.182:46000",
@@ -3758,9 +3652,9 @@
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 45.88.12.151:2083",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 144.31.99.252:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 31.76.80.230:8443",
-        "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 46.62.152.237:8009",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 185.246.191.243:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 65.109.211.154:443",
+        "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 95.216.182.174:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 95.217.24.119:2087",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 13.143.129.45:443",
         "\uD83C\uDDEB\uD83C\uDDEE Finland - SS 157.228.128.59:443",
